@@ -7,10 +7,6 @@
     android:background="#FFFFFF"
     tools:context=".MainActivity">
 
-    <!-- clock icon -->
-
-    <!-- Title -->
-
     <ImageButton
         android:id="@+id/imageButton2"
         android:layout_width="110dp"
@@ -32,7 +28,7 @@
         android:layout_marginEnd="24dp"
         android:layout_marginBottom="32dp"
         android:backgroundTint="#8158FC"
-        android:text="Entrar"
+        android:text="@string/entrar"
         app:cornerRadius="12dp"
         android:textColor="#FFFFFF"
         android:textSize="16sp"
@@ -49,7 +45,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="Faltei Lascaux"
+        android:text="@string/faltei_lascaux"
         android:textColor="#8158FC"
         android:textSize="34sp"
         android:textStyle="bold"
@@ -90,7 +86,7 @@
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:hint="Senha"
+            android:hint="@string/senha"
             android:inputType="textPassword"
             android:textColor="#464646" />
     </com.google.android.material.textfield.TextInputLayout>
@@ -112,7 +108,7 @@
         <com.google.android.material.textfield.TextInputEditText
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Email | Usuário ou RA"
+            android:hint="@string/email_usu_rio_ou_ra"
             android:textColor="#464646" />
     </com.google.android.material.textfield.TextInputLayout>
 
@@ -124,7 +120,7 @@
         android:fontFamily="@font/scada"
         android:paddingStart="24dp"
         android:paddingEnd="24dp"
-        android:text="Esqueci a senha"
+        android:text="@string/esqueci_a_senha"
         android:textAlignment="center"
         android:textColor="#4285F4"
         android:textSize="15sp"
@@ -141,7 +137,7 @@
         android:fontFamily="@font/scada"
         android:paddingStart="24dp"
         android:paddingEnd="24dp"
-        android:text="A parceria perfeita pra te ajudar no controle de frequência da faculdade!"
+        android:text="@string/a_parceria_perfeita_pra_te_ajudar_no_controle_de_frequ_ncia_da_faculdade"
         android:textAlignment="center"
         android:textColor="#020000"
         android:textSize="18sp"
@@ -150,19 +146,15 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/textView" />
 
-    <!-- subtitle -->
-
-    <!-- box username-->
-
     <TextView
         android:id="@+id/textSingup"
-        android:layout_width="114dp"
-        android:layout_height="27dp"
+        android:layout_width="136dp"
+        android:layout_height="18dp"
         android:layout_marginTop="324dp"
         android:fontFamily="@font/scada"
         android:paddingStart="24dp"
         android:paddingEnd="24dp"
-        android:text="Cadastrar"
+        android:text="@string/cadastrar_se"
         android:textAlignment="center"
         android:textColor="#4285F4"
         android:textSize="15sp"
@@ -178,28 +170,25 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginEnd="24dp"
-        android:text="Entrar com Google"
+        android:text="@string/entrar_com_google"
         app:cornerRadius="12dp"
         android:paddingStart="50dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/textForgetpass" />
+        app:layout_constraintTop_toBottomOf="@id/textForgetpass"
+        tools:ignore="RtlSymmetry" />
 
     <ImageView
         android:id="@+id/imageView"
         android:layout_width="35dp"
         android:layout_height="37dp"
         android:layout_marginBottom="8dp"
+        android:contentDescription="@string/todo"
         app:layout_constraintBottom_toBottomOf="@id/button"
         app:layout_constraintEnd_toEndOf="@id/button"
         app:layout_constraintHorizontal_bias="0.216"
         app:layout_constraintStart_toStartOf="@id/button"
         app:srcCompat="@drawable/google" />
-
-    <!-- box pass -->
-
-
-    <!-- bot. entrar-->
 
 </androidx.constraintlayout.widget.ConstraintLayout>
